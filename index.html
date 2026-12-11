@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Jhudiel Motor Oil</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- HEADER -->
+<header>
+	<div class="logo">
+		<div class="logo-box">
+			<img src="wheel.png" alt="Logo">
+		</div>
+		<h1>Jhudiel Motor Oil</h1>
+    </div>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#" id="cart-link">Cart (0)</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+	<h2>The right oil for every ride.</h2>
+    <p>Engine oil for motorcycles, scooters, cars, and trucks. Delivered anywhere in the Philippines.</p>
+    <a href="#products" class="button">Shop motor oil</a>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+	<h2>Motor oil products</h2>
+	<div class="shop-controls">
+		<input type="search" id="search" placeholder="Search oil..." aria-label="Search products">
+		<select id="category" aria-label="Filter by type">
+			<option value="all">All types</option>
+			<option>Motorcycle</option>
+			<option>Scooter</option>
+			<option>Car</option>
+			<option>Diesel / Truck</option>
+		</select>
+		<select id="sort" aria-label="Sort by price">
+			<option value="default">Sort: Default</option>
+			<option value="low">Price: Low to High</option>
+			<option value="high">Price: High to Low</option>
+		</select>
+	</div>
+	<p id="no-results" hidden>No products match your search.</p>
+
+<!-- To add a product, copy one <div class="product"> block and change the details -->
+	<div class="product-list">
+		<div class="product">
+			<div class="photo"><img src="FullySynthetic10W-40.jpg" alt="Fully Synthetic 10W-40"></div>
+			<p class="category">Motorcycle</p>
+			<h3>Fully Synthetic 10W-40</h3>
+			<p>1 Liter</p>
+			<p class="price">&#8369;450</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="ScooterOil10W-30.jpg" alt="Scooter Oil 10W-30"></div>
+			<p class="category">Scooter</p>
+			<h3>Scooter Oil 10W-30</h3>
+			<p>800 mL</p>
+			<p class="price">&#8369;280</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="Semi-Synthetic5W-30.png" alt="Semi-Synthetic 5W-30"></div>
+			<p class="category">Car</p>
+			<h3>Semi-Synthetic 5W-30</h3>
+			<p>4 Liters</p>
+			<p class="price">&#8369;1,650</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="HeavyDutyDiesel15W-40.png" alt="Heavy Duty Diesel 15W-40"></div>
+			<p class="category">Diesel / Truck</p>
+			<h3>Heavy Duty Diesel 15W-40</h3>
+			<p>6 Liters</p>
+			<p class="price">&#8369;1,980</p>
+			<button>Add to cart</button>
+		</div>
+		
+		<div class="product">
+			<div class="photo"><img src="SemiSynthetic10W-40.jpg" alt="Semi-Synthetic 10W-40"></div>
+			<p class="category">Motorcycle</p>
+			<h3>Semi-Synthetic 10W-40</h3>
+			<p>1 Liter</p>
+			<p class="price">&#8369;380</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="Racing10W-50.jpg" alt="Racing Fully Synthetic 10W-50"></div>
+			<p class="category">Motorcycle</p>
+			<h3>Racing Fully Synthetic 10W-50</h3>
+			<p>1 Liter</p>
+			<p class="price">&#8369;520</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="ScooterSynthetic10W-40.jpg" alt="Fully Synthetic Scooter Oil 10W-40"></div>
+			<p class="category">Scooter</p>
+			<h3>Fully Synthetic Scooter Oil 10W-40</h3>
+			<p>800 mL</p>
+			<p class="price">&#8369;350</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="ScooterGearOil.jpg" alt="Scooter Gear Oil 80W-90"></div>
+			<p class="category">Scooter</p>
+			<h3>Scooter Gear Oil 80W-90</h3>
+			<p>120 mL</p>
+			<p class="price">&#8369;85</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="FullySynthetic0W-20.jpg" alt="Fully Synthetic 0W-20"></div>
+			<p class="category">Car</p>
+			<h3>Fully Synthetic 0W-20</h3>
+			<p>4 Liters</p>
+			<p class="price">&#8369;2,450</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="Mineral20W-50.jpg" alt="Mineral Engine Oil 20W-50"></div>
+			<p class="category">Car</p>
+			<h3>Mineral Engine Oil 20W-50</h3>
+			<p>4 Liters</p>
+			<p class="price">&#8369;1,150</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="DieselSemiSynthetic10W-40.jpg" alt="Semi-Synthetic Diesel 10W-40"></div>
+			<p class="category">Diesel / Truck</p>
+			<h3>Semi-Synthetic Diesel 10W-40</h3>
+			<p>6 Liters</p>
+			<p class="price">&#8369;2,350</p>
+			<button>Add to cart</button>
+		</div>
+
+		<div class="product">
+			<div class="photo"><img src="HeavyDutyDiesel20W-50.jpg" alt="Heavy Duty Diesel 20W-50"></div>
+			<p class="category">Diesel / Truck</p>
+			<h3>Heavy Duty Diesel 20W-50</h3>
+			<p>18 Liters</p>
+			<p class="price">&#8369;5,400</p>
+			<button>Add to cart</button>
+		</div>
+
+	</div>
+</section>
+
+<!-- WHY US -->
+<section id="why-us" class="light">
+	<h2>Why buy from us</h2>
+    <ul>
+      <li><strong>Original products:</strong> Sealed bottles from authorized suppliers.</li>
+      <li><strong>Nationwide delivery:</strong> Shipping to Luzon, Visayas, and Mindanao.</li>
+      <li><strong>Pay your way:</strong> Cash on delivery, GCash, Maya, or bank transfer.</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Cebu City, Philippines | email@example.com | 0900 000 0000</p>
+    <p>2026 Web Systems Final Project.</p>
+</footer>
+
+<script src="cart.js"></script>
+<script src="auth.js"></script>
+<script src="shop.js"></script>
+
+</body>
+</html>
