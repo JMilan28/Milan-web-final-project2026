@@ -299,7 +299,7 @@ footer {
 
 /* ---------- Mobile ---------- */
 @media (max-width: 600px) {
-  header { padding: 10px 15px; gap: 12px; }
+  header { padding: 10px 15px; gap: 16px; }
   section { padding: 30px 15px; }
   .hero h2 { font-size: 28px; }
   .product-list { justify-content: center; }
