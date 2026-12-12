@@ -130,6 +130,13 @@ section {
   text-align: center;
   display: flex;
   flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(10, 42, 102, 0.2);
+  border-color: #1e6fd9;
 }
 
 .product button {
